@@ -1,7 +1,5 @@
 <p align="center">
-  <img src="./Chakram_%20Code%20Beyond%20Horizons.png"
-       width="100%"
-       alt="CHAKRAM - Code Beyond Horizons">
+  <img src="./chakram-banner.png" width="100%" alt="CHAKRAM Banner">
 </p>
 
 ---
