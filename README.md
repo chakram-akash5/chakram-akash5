@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="./Chakram_%20Code%20Beyond%20Horizons.png"
+       width="100%"
+       alt="CHAKRAM - Code Beyond Horizons">
+</p>
+
+---
 # `AKASH CHAKRAM`
 
 ### `C++ DEVELOPER` · `COMPETITIVE PROGRAMMER` · `SYSTEMS ENGINEERING ENTHUSIAST`
