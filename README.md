@@ -10,12 +10,12 @@
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
-│   > INITIALIZING DEVELOPER PROFILE...                         │
-│   > USER: AKASH CHAKRAM                                       │
+│   > INITIALIZING DEVELOPER PROFILE...                        │
+│   > USER: AKASH CHAKRAM                                      │
 │   > DOMAIN: COMPUTER SCIENCE & SOFTWARE ENGINEERING          │
-│   > PRIMARY LANGUAGE: C++                                     │
-│   > INTERESTS: SYSTEMS | ALGORITHMS | PERFORMANCE             │
-│   > STATUS: BUILDING & LEARNING                               │
+│   > PRIMARY LANGUAGE: C++                                    │
+│   > INTERESTS: SYSTEMS | ALGORITHMS | PERFORMANCE            │
+│   > STATUS: BUILDING & LEARNING                              │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
